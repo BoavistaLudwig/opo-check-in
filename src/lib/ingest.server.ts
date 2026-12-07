@@ -4,8 +4,8 @@ import { SHAPES, snapshotFor, type Shape } from "@/data/analytics";
 import type { CheckIn } from "@/data/checkins";
 import { getSql, type Sql } from "@/lib/db";
 
-/** Bearer token for POST /api/board. Override with BOARD_INGEST_TOKEN. */
-const BOARD_TOKEN = "7908a15528dfa23ffe7cca10e0fdbd06e9a798f8410973c7";
+/** Bearer token for POST /api/board. Set BOARD_INGEST_TOKEN. GitHub Pages does not serve this route. */
+const BOARD_TOKEN = "";
 
 const ROLES = new Set(["Founder", "Investor", "Employee", "Operator"]);
 const CITIES = new Set(["Porto", "Gaia", "Matosinhos"]);
