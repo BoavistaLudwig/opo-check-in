@@ -2,69 +2,206 @@
   "checkinsUpdatedAt": "2026-12-06T09:00:00+00:00",
   "now": [
     {
-      "name": "Krzysztof Cieślak",
-      "handle": "@k_cieslak",
+      "name": "Henrique Cruz",
+      "handle": "@HenrM_Cruz",
       "role": "Employee",
-      "org": "GitHub Next",
-      "when": "8 Nov 2026",
-      "quote": "Good afternoon Porto! I’m so happy to be back. On Tuesday I’ll speak at Porto Tech Hub about agentic collaborative environments and future of developer tools.",
-      "url": "https://x.com/k_cieslak/status/2119469429880954972"
+      "org": "",
+      "when": "4 Dec 2026",
+      "quote": "Yesterday we had our first @Superhuman meetup in Porto, and it was a blast!",
+      "url": "https://x.com/HenrM_Cruz/status/2128792221646221739",
+      "postedOn": "2026-12-04"
     }
   ],
   "past": [
     {
+      "name": "Prasann Pandya",
+      "handle": "@prasann_pandya",
+      "role": "Founder",
+      "org": "",
+      "when": "2 Dec 2026",
+      "quote": "I was born in India, spent half my life in Canada, worked in San Francisco as an AI engineer, and somehow I ended up in Porto.",
+      "url": "https://x.com/prasann_pandya/status/2128141264704946348",
+      "postedOn": "2026-12-02"
+    },
+    {
+      "name": "Marcos Carneiro Issler",
+      "handle": "@isslerman",
+      "role": "Founder",
+      "org": "",
+      "when": "28 Nov 2026",
+      "quote": "I am back in Porto.",
+      "url": "https://x.com/isslerman/status/2126639387001983269",
+      "postedOn": "2026-11-28"
+    },
+    {
+      "name": "Prasann Pandya",
+      "handle": "@prasann_pandya",
+      "role": "Founder",
+      "org": "",
+      "when": "25 Nov 2026",
+      "quote": "Why I left SF and now moved to Porto? I moved to SF in late 2021 thinking I'd stay forever. Then ChatGPT launched, I quit my job on visa and built MyReader. 3-4k users in three months, paying users, and I still couldn't raise. Realized, in SF the brand name on your CV matters",
+      "url": "https://x.com/prasann_pandya/status/2125595978250039461",
+      "postedOn": "2026-11-25"
+    },
+    {
+      "name": "Kalemi",
+      "handle": "@kalemi",
+      "role": "Founder",
+      "org": "",
+      "when": "23 Nov 2026",
+      "quote": "From Web Summit in Lisbon to Nazaré, Porto, and the Douro Valley.",
+      "url": "https://x.com/kalemi/status/2124862012044022109",
+      "postedOn": "2026-11-23"
+    },
+    {
+      "name": "Santiago Louro",
+      "handle": "@santiagolouro",
+      "role": "Employee",
+      "org": "",
+      "when": "19 Nov 2026",
+      "quote": "Great to reconnect after unexpectedly bumping into each other on the flight to Porto!",
+      "url": "https://x.com/santiagolouro/status/2123343758565544206",
+      "postedOn": "2026-11-19"
+    },
+    {
+      "name": "Diana Todea",
+      "handle": "@dianavtodea",
+      "role": "Employee",
+      "org": "",
+      "when": "19 Nov 2026",
+      "quote": "Next heading to @KCDPorto!",
+      "url": "https://x.com/dianavtodea/status/2123469863754834420",
+      "postedOn": "2026-11-19"
+    },
+    {
+      "name": "Prasann Pandya",
+      "handle": "@prasann_pandya",
+      "role": "Founder",
+      "org": "",
+      "when": "18 Nov 2026",
+      "quote": "Every midweek I go to Porto Track Club and almost destroy myself running. Started it when I moved to Portugal, mostly to meet people. Now it's the one night a week my head goes quiet. Building a company is all brain work, you're in your head all the time. An hour of going all",
+      "url": "https://x.com/prasann_pandya/status/2123197386184933737",
+      "postedOn": "2026-11-18"
+    },
+    {
+      "name": "Prasann Pandya",
+      "handle": "@prasann_pandya",
+      "role": "Founder",
+      "org": "",
+      "when": "18 Nov 2026",
+      "quote": "Porto AI ecosystem is brewing thanks to @Gonzohall. Also being surrounded by so many creatives, Porto is the best place to be building Ken, an AI assistant for creators & founders, that takes care of your work, edits your content, posts for you, handles your admin, does",
+      "url": "https://x.com/prasann_pandya/status/2123037829215195209",
+      "postedOn": "2026-11-18"
+    },
+    {
+      "name": "Noah Horner",
+      "handle": "@noahhorner_",
+      "role": "Founder",
+      "org": "",
+      "when": "18 Nov 2026",
+      "quote": "landed in porto straight to buy a bifana and coffee",
+      "url": "https://x.com/noahhorner_/status/2123106821812494631",
+      "postedOn": "2026-11-18"
+    },
+    {
       "name": "Nicolas Fränkel",
       "handle": "@nicolas_frankel",
       "role": "Employee",
-      "org": "GarmSol",
-      "when": "8 Nov 2026",
-      "quote": "I’m spending the week-end in Porto before Porto Tech Hub, and yesterday I went to my first Home Assistant meetup.",
-      "url": "https://x.com/nicolas_frankel/status/2119358990539010106"
+      "org": "",
+      "when": "15 Nov 2026",
+      "quote": "Last Tuesday, I was at @PortoTechHub conference.",
+      "url": "https://x.com/nicolas_frankel/status/2122025949961269376",
+      "postedOn": "2026-11-15"
     },
     {
-      "name": "Luke Tucker",
-      "handle": "@luketucker",
-      "role": "Investor",
-      "org": "Outshift",
-      "when": "Aug 2026",
-      "quote": "Awesome seeing an amazing friend, hacker, startup founder and CTO @0xacb in Porto last week!",
-      "url": "https://x.com/luketucker/status/2085561453512475002"
+      "name": "Henrique Cruz",
+      "handle": "@HenrM_Cruz",
+      "role": "Employee",
+      "org": "",
+      "when": "12 Nov 2026",
+      "quote": "We're having our first @Superhuman / @coda_hq meetup in Porto! 🗓️ December 3rd 🏢 Superhuman Porto office (ex-Rows office) It's an informal gathering of Superhuman Docs fans and friends. Spots are limited; join us! What's happening: ​🗺️ See what’s next. Get a first look at",
+      "url": "https://x.com/HenrM_Cruz/status/2120874365571019210",
+      "postedOn": "2026-11-12"
     },
     {
-      "name": "Rodolfo Melogli",
-      "handle": "@rmelogli",
+      "name": "Eddie Jaoude",
+      "handle": "@eddiejaoude",
+      "role": "Employee",
+      "org": "",
+      "when": "12 Nov 2026",
+      "quote": "trying to meet other geeks while out walking in the rain in Porto",
+      "url": "https://x.com/eddiejaoude/status/2120923280156631359",
+      "postedOn": "2026-11-12"
+    },
+    {
+      "name": "Baris Ergin",
+      "handle": "@barisergin",
       "role": "Founder",
-      "org": "WooCommerce",
-      "when": "Nov 2025",
-      "quote": "On Nov 15 I’m flying to Porto for the sold-out WordPress Day for Ecommerce 2025, where I’ll also be speaking.",
-      "url": "https://x.com/rmelogli/status/1985709473399181423"
-    },
-    {
-      "name": "Ed Seidewitz",
-      "handle": "@seidewitz",
-      "role": "Operator",
-      "org": "Modelsward",
-      "when": "Feb 2025",
-      "quote": "Heading to Porto, Portugal, for the Modelsward 2025 conference.",
-      "url": "https://x.com/seidewitz/status/1894143028396175468"
-    },
-    {
-      "name": "Chain4Energy",
-      "handle": "@Chain4Energy",
-      "role": "Founder",
-      "org": "C4E",
-      "when": "Jun 2024",
-      "quote": "Our team has been participating in the IEEE MELECON 2024 in Porto. Our CEO @DSkrobacz just held a lecture on how DePIN revolutionizes energy.",
-      "url": "https://x.com/Chain4Energy/status/1805647426306416769"
+      "org": "",
+      "when": "11 Nov 2026",
+      "quote": "We are having a regular fall Wednesday here in Porto, light rain, no wind, big waves... nothing special..",
+      "url": "https://x.com/barisergin/status/2120511556475642343",
+      "postedOn": "2026-11-11"
     },
     {
       "name": "Alina Yurenko",
       "handle": "@alina_yurenko",
       "role": "Employee",
-      "org": "Oracle",
-      "when": "Aug 2026",
-      "quote": "Happy to be back in Porto for @PortoTechHub 2026! I'll be speaking about building fast AI search and automation with @GraalVM.",
-      "url": "https://x.com/alina_yurenko/status/2087883053964169447"
+      "org": "",
+      "when": "11 Nov 2026",
+      "quote": "sure, let's grab coffee today!",
+      "url": "https://x.com/alina_yurenko/status/2120441382883983854",
+      "postedOn": "2026-11-11"
+    },
+    {
+      "name": "Eddie Jaoude",
+      "handle": "@eddiejaoude",
+      "role": "Employee",
+      "org": "",
+      "when": "11 Nov 2026",
+      "quote": "I am in Porto this week also",
+      "url": "https://x.com/eddiejaoude/status/2120337231915229626",
+      "postedOn": "2026-11-11"
+    },
+    {
+      "name": "Eddie Jaoude",
+      "handle": "@eddiejaoude",
+      "role": "Employee",
+      "org": "",
+      "when": "10 Nov 2026",
+      "quote": "It don’t hit us in Porto yet",
+      "url": "https://x.com/eddiejaoude/status/2120228994708865303",
+      "postedOn": "2026-11-10"
+    },
+    {
+      "name": "Diego Rodríguez",
+      "handle": "@diegorosec",
+      "role": "Employee",
+      "org": "",
+      "when": "10 Nov 2026",
+      "quote": "At @PortoTechHub with @lfraile seeing the talk by Rui Quintino.",
+      "url": "https://x.com/diegorosec/status/2120119378012196894",
+      "postedOn": "2026-11-10"
+    },
+    {
+      "name": "Alina Yurenko",
+      "handle": "@alina_yurenko",
+      "role": "Employee",
+      "org": "",
+      "when": "10 Nov 2026",
+      "quote": "Found the Java speakers corner at Porto Tech Hub",
+      "url": "https://x.com/alina_yurenko/status/2120170490073436165",
+      "postedOn": "2026-11-10"
+    },
+    {
+      "name": "Alina Yurenko",
+      "handle": "@alina_yurenko",
+      "role": "Employee",
+      "org": "",
+      "when": "10 Nov 2026",
+      "quote": "Great start to the day at the @PortoTechHub conference talking about building AI-powered applications with @GraalVM!",
+      "url": "https://x.com/alina_yurenko/status/2120147877758693560",
+      "postedOn": "2026-11-10"
     },
     {
       "name": "Mete Atamel",
@@ -73,43 +210,58 @@
       "org": "Google",
       "when": "10 Nov 2026",
       "quote": "Thanks to everyone who came to my Tour of Agent Protocols talk at @PortoTechHub Conference today!",
-      "url": "https://x.com/meteatamel/status/2120261539760607300"
+      "url": "https://x.com/meteatamel/status/2120261539760607300",
+      "postedOn": "2026-11-10"
     },
     {
-      "name": "Ben Lakoff",
-      "handle": "@benlakoff",
-      "role": "Investor",
-      "org": "BanklessVC",
-      "when": "May 2026",
-      "quote": "Catch you in Porto this week if you're at SIM Conference. DMs open.",
-      "url": "https://x.com/benlakoff/status/2054248430675935394"
+      "name": "Nick.B",
+      "handle": "@nickbrutyan",
+      "role": "Operator",
+      "org": "",
+      "when": "8 Nov 2026",
+      "quote": "spending this sunday in porto",
+      "url": "https://x.com/nickbrutyan/status/2119449617045790941",
+      "postedOn": "2026-11-08"
     },
     {
-      "name": "Eddie Jaoude",
-      "handle": "@eddiejaoude",
+      "name": "Nicolas Fränkel",
+      "handle": "@nicolas_frankel",
       "role": "Employee",
-      "org": "PayPal",
-      "when": "Sep 2026",
-      "quote": "Hello Porto. Who wants to geek out?",
-      "url": "https://x.com/eddiejaoude/status/2104306823742550104"
+      "org": "GarmSol",
+      "when": "8 Nov 2026",
+      "quote": "I'm spending the week-end in Porto before @PortoTechHub",
+      "url": "https://x.com/nicolas_frankel/status/2119358990539010106",
+      "postedOn": "2026-11-08"
     },
     {
-      "name": "Andy McNamara",
-      "handle": "@andymac3d",
-      "role": "Operator",
-      "org": "Outpost",
-      "when": "Aug 2026",
-      "quote": "New t-shirt purchase whilst visiting Porto which I shall wear with ironic pride at my next AI panel or conference talk.",
-      "url": "https://x.com/andymac3d/status/2089783706055594361"
+      "name": "Krzysztof Cieślak",
+      "handle": "@k_cieslak",
+      "role": "Employee",
+      "org": "GitHub Next",
+      "when": "8 Nov 2026",
+      "quote": "Good afternoon Porto 🇵🇹! I’m so happy to be back 🥰 On Tuesday I’ll speak at @PortoTechHub conference",
+      "url": "https://x.com/k_cieslak/status/2119469429880954972",
+      "postedOn": "2026-11-08"
     },
     {
-      "name": "Stephen R. C. Hicks",
-      "handle": "@SRCHicks",
-      "role": "Operator",
-      "org": "NICON",
-      "when": "Sep 2026",
-      "quote": "I will be giving a talk in Porto, Portugal this coming week at NICON.",
-      "url": "https://x.com/SRCHicks/status/2098784735128440954"
+      "name": "Nicolas Fränkel",
+      "handle": "@nicolas_frankel",
+      "role": "Employee",
+      "org": "",
+      "when": "7 Nov 2026",
+      "quote": "Hello from Porto",
+      "url": "https://x.com/nicolas_frankel/status/2119155245469057030",
+      "postedOn": "2026-11-07"
+    },
+    {
+      "name": "Flavio Amiel",
+      "handle": "@fba",
+      "role": "Founder",
+      "org": "",
+      "when": "1 Nov 2026",
+      "quote": "I’m taking Levels call to walk and talk business. It’s been an idea in my mind for a long time, but I was too lazy to do it. I’ll be doing the first walk and talk next week in Porto. Reply below if interested. @levelsio you’re invited!",
+      "url": "https://x.com/fba/status/2116910499698811200",
+      "postedOn": "2026-11-01"
     },
     {
       "name": "Tiago Gonçalves",
@@ -118,7 +270,138 @@
       "org": "Loka",
       "when": "Sep 2026",
       "quote": "I'll be taking the stage at the Sword AI Summit 2026 in Porto on October 3rd!",
-      "url": "https://x.com/GalvesTiago/status/2094815405697114297"
+      "url": "https://x.com/GalvesTiago/status/2094815405697114297",
+      "postedOn": "2026-09-01"
+    },
+    {
+      "name": "Stephen R. C. Hicks",
+      "handle": "@SRCHicks",
+      "role": "Operator",
+      "org": "NICON",
+      "when": "Sep 2026",
+      "quote": "I will be giving a talk in Porto, Portugal this coming week at NICON.",
+      "url": "https://x.com/SRCHicks/status/2098784735128440954",
+      "postedOn": "2026-09-01"
+    },
+    {
+      "name": "Eddie Jaoude",
+      "handle": "@eddiejaoude",
+      "role": "Employee",
+      "org": "PayPal",
+      "when": "Sep 2026",
+      "quote": "Hello Porto. Who wants to geek out?",
+      "url": "https://x.com/eddiejaoude/status/2104306823742550104",
+      "postedOn": "2026-09-01"
+    },
+    {
+      "name": "Andy McNamara",
+      "handle": "@andymac3d",
+      "role": "Operator",
+      "org": "Outpost",
+      "when": "18 Aug 2026",
+      "quote": "whilst visiting Porto",
+      "url": "https://x.com/andymac3d/status/2089783706055594361",
+      "postedOn": "2026-08-18"
+    },
+    {
+      "name": "Alina Yurenko",
+      "handle": "@alina_yurenko",
+      "role": "Employee",
+      "org": "Oracle",
+      "when": "13 Aug 2026",
+      "quote": "Happy to be back in Porto for @PortoTechHub 2026!",
+      "url": "https://x.com/alina_yurenko/status/2087883053964169447",
+      "postedOn": "2026-08-13"
+    },
+    {
+      "name": "Luke Tucker",
+      "handle": "@luketucker",
+      "role": "Investor",
+      "org": "Outshift",
+      "when": "Aug 2026",
+      "quote": "Awesome seeing an amazing friend, hacker, startup founder and CTO @0xacb in Porto last week!",
+      "url": "https://x.com/luketucker/status/2085561453512475002",
+      "postedOn": "2026-08-01"
+    },
+    {
+      "name": "Razvan Muntian",
+      "handle": "@razvanmuntian",
+      "role": "Founder",
+      "org": "",
+      "when": "Jul 2026",
+      "quote": "today I'm working from my favourite restaurant in Porto, Portugal.",
+      "url": "https://x.com/razvanmuntian/status/2072971204999123329",
+      "postedOn": "2026-07-01"
+    },
+    {
+      "name": "Luis Oala",
+      "handle": "@LuisOala",
+      "role": "Founder",
+      "org": "",
+      "when": "4 May 2026",
+      "quote": "happy to be back in porto",
+      "url": "https://x.com/LuisOala/status/2051365941401854262",
+      "postedOn": "2026-05-04"
+    },
+    {
+      "name": "Ben Lakoff",
+      "handle": "@benlakoff",
+      "role": "Investor",
+      "org": "BanklessVC",
+      "when": "May 2026",
+      "quote": "Catch you in Porto this week if you're at SIM Conference. DMs open.",
+      "url": "https://x.com/benlakoff/status/2054248430675935394",
+      "postedOn": "2026-05-01"
+    },
+    {
+      "name": "Rodolfo Melogli",
+      "handle": "@rmelogli",
+      "role": "Founder",
+      "org": "WooCommerce",
+      "when": "Nov 2025",
+      "quote": "On Nov 15 I’m flying to Porto for the sold-out WordPress Day for Ecommerce 2025, where I’ll also be speaking.",
+      "url": "https://x.com/rmelogli/status/1985709473399181423",
+      "postedOn": "2025-11-01"
+    },
+    {
+      "name": "Raphael De Lio",
+      "handle": "@RaphaelDeLio",
+      "role": "Employee",
+      "org": "",
+      "when": "19 Mar 2025",
+      "quote": "Semana que vem vou realizar o mesmo talk em Lisboa e no Porto!",
+      "url": "https://x.com/RaphaelDeLio/status/1899780672031461547",
+      "postedOn": "2025-03-19"
+    },
+    {
+      "name": "Ed Seidewitz",
+      "handle": "@seidewitz",
+      "role": "Operator",
+      "org": "Modelsward",
+      "when": "Feb 2025",
+      "quote": "Heading to Porto, Portugal, for the Modelsward 2025 conference.",
+      "url": "https://x.com/seidewitz/status/1894143028396175468",
+      "postedOn": "2025-02-01"
+    },
+    {
+      "name": "Nicolas Fränkel",
+      "handle": "@nicolas_frankel",
+      "role": "Employee",
+      "org": "",
+      "when": "28 Nov 2024",
+      "quote": "Back home from @PortoTechHub in sunny Porto.",
+      "url": "https://x.com/nicolas_frankel/status/1862063902747439429",
+      "postedOn": "2024-11-28"
+    },
+    {
+      "name": "Chain4Energy",
+      "handle": "@Chain4Energy",
+      "role": "Founder",
+      "org": "C4E",
+      "when": "Jun 2024",
+      "quote": "Our team has been participating in the IEEE MELECON 2024 in Porto. Our CEO @DSkrobacz just held a lecture on how DePIN revolutionizes energy.",
+      "url": "https://x.com/Chain4Energy/status/1805647426306416769",
+      "postedOn": "2024-06-01"
     }
   ],
   "events": [
@@ -148,6 +431,51 @@
       "price": "Members free · Non-members €20+VAT",
       "url": "https://bpcc.pt/events/bpcc-ai-connect-from-what-ai-says-to-what-ai-does-4-december-2026-1730-2000-catolica-porto-sbe-%C2%B7-session-in-english/",
       "note": "From what AI says to what AI does. Session in English with Ricardo Ribeiro. Topics voted by registrants."
+    },
+    {
+      "name": "Coworking Thursdays (Porto) — Vertical Firmeza",
+      "startsAt": "2026-12-10T09:00:00+00:00",
+      "place": "Vertical Coworking Firmeza, Rua da Firmeza 369",
+      "city": "Porto",
+      "price": "Free",
+      "url": "https://www.coworkingthursdays.pt/event-details/porto-vertical-2",
+      "note": "09:00–18:00 Lisbon time. Registration opens 7 Dec 2026 at 13:00."
+    },
+    {
+      "name": "Power Hour #28 FinTech Innovation with CMVM",
+      "startsAt": "2026-12-10T14:00:00+00:00",
+      "place": "UPTEC Asprela I, Rua Alfredo Allen 455",
+      "city": "Porto",
+      "price": "Free",
+      "url": "https://luma.com/c4kor4ab",
+      "note": "Hosted by UPTEC. CMVM Inov and Market4Growth Sandbox, plus an AMA with the regulator. Optional office hours 15:30–16:30."
+    },
+    {
+      "name": "Founders Running Club :: Porto",
+      "startsAt": "2026-12-12T10:00:00+00:00",
+      "place": "Jardim do Morro",
+      "city": "Gaia",
+      "price": "Free",
+      "url": "https://www.meetup.com/founders-running-club-porto/events/gsvnwtyjcqbqb/",
+      "note": "Weekly founders and investors easy run, then coffee."
+    },
+    {
+      "name": "The Build Room",
+      "startsAt": "2026-12-12T12:30:00+00:00",
+      "place": "NOLA 2.0, R. do Bolhão 124",
+      "city": "Porto",
+      "price": "",
+      "url": "https://www.meetup.com/the-build-room/events/317537000/",
+      "note": "Saturday session for people already building with AI."
+    },
+    {
+      "name": "Tech Foundry Portugal | Demo Day (Deep Tech Edition)",
+      "startsAt": "2026-12-15T09:30:00+00:00",
+      "place": "Palácio da Bolsa",
+      "city": "Porto",
+      "price": "Invite",
+      "url": "https://luma.com/4r2mxxav",
+      "note": "Deep-tech accelerator demo day. Startups pitch to investors and partners."
     }
   ]
 }
