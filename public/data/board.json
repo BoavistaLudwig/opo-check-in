@@ -1,0 +1,153 @@
+{
+  "checkinsUpdatedAt": "2026-12-06T09:00:00+00:00",
+  "now": [
+    {
+      "name": "Krzysztof Cieślak",
+      "handle": "@k_cieslak",
+      "role": "Employee",
+      "org": "GitHub Next",
+      "when": "8 Nov 2026",
+      "quote": "Good afternoon Porto! I’m so happy to be back. On Tuesday I’ll speak at Porto Tech Hub about agentic collaborative environments and future of developer tools.",
+      "url": "https://x.com/k_cieslak/status/2119469429880954972"
+    }
+  ],
+  "past": [
+    {
+      "name": "Nicolas Fränkel",
+      "handle": "@nicolas_frankel",
+      "role": "Employee",
+      "org": "GarmSol",
+      "when": "8 Nov 2026",
+      "quote": "I’m spending the week-end in Porto before Porto Tech Hub, and yesterday I went to my first Home Assistant meetup.",
+      "url": "https://x.com/nicolas_frankel/status/2119358990539010106"
+    },
+    {
+      "name": "Luke Tucker",
+      "handle": "@luketucker",
+      "role": "Investor",
+      "org": "Outshift",
+      "when": "Aug 2026",
+      "quote": "Awesome seeing an amazing friend, hacker, startup founder and CTO @0xacb in Porto last week!",
+      "url": "https://x.com/luketucker/status/2085561453512475002"
+    },
+    {
+      "name": "Rodolfo Melogli",
+      "handle": "@rmelogli",
+      "role": "Founder",
+      "org": "WooCommerce",
+      "when": "Nov 2025",
+      "quote": "On Nov 15 I’m flying to Porto for the sold-out WordPress Day for Ecommerce 2025, where I’ll also be speaking.",
+      "url": "https://x.com/rmelogli/status/1985709473399181423"
+    },
+    {
+      "name": "Ed Seidewitz",
+      "handle": "@seidewitz",
+      "role": "Operator",
+      "org": "Modelsward",
+      "when": "Feb 2025",
+      "quote": "Heading to Porto, Portugal, for the Modelsward 2025 conference.",
+      "url": "https://x.com/seidewitz/status/1894143028396175468"
+    },
+    {
+      "name": "Chain4Energy",
+      "handle": "@Chain4Energy",
+      "role": "Founder",
+      "org": "C4E",
+      "when": "Jun 2024",
+      "quote": "Our team has been participating in the IEEE MELECON 2024 in Porto. Our CEO @DSkrobacz just held a lecture on how DePIN revolutionizes energy.",
+      "url": "https://x.com/Chain4Energy/status/1805647426306416769"
+    },
+    {
+      "name": "Alina Yurenko",
+      "handle": "@alina_yurenko",
+      "role": "Employee",
+      "org": "Oracle",
+      "when": "Aug 2026",
+      "quote": "Happy to be back in Porto for @PortoTechHub 2026! I'll be speaking about building fast AI search and automation with @GraalVM.",
+      "url": "https://x.com/alina_yurenko/status/2087883053964169447"
+    },
+    {
+      "name": "Mete Atamel",
+      "handle": "@meteatamel",
+      "role": "Employee",
+      "org": "Google",
+      "when": "10 Nov 2026",
+      "quote": "Thanks to everyone who came to my Tour of Agent Protocols talk at @PortoTechHub Conference today!",
+      "url": "https://x.com/meteatamel/status/2120261539760607300"
+    },
+    {
+      "name": "Ben Lakoff",
+      "handle": "@benlakoff",
+      "role": "Investor",
+      "org": "BanklessVC",
+      "when": "May 2026",
+      "quote": "Catch you in Porto this week if you're at SIM Conference. DMs open.",
+      "url": "https://x.com/benlakoff/status/2054248430675935394"
+    },
+    {
+      "name": "Eddie Jaoude",
+      "handle": "@eddiejaoude",
+      "role": "Employee",
+      "org": "PayPal",
+      "when": "Sep 2026",
+      "quote": "Hello Porto. Who wants to geek out?",
+      "url": "https://x.com/eddiejaoude/status/2104306823742550104"
+    },
+    {
+      "name": "Andy McNamara",
+      "handle": "@andymac3d",
+      "role": "Operator",
+      "org": "Outpost",
+      "when": "Aug 2026",
+      "quote": "New t-shirt purchase whilst visiting Porto which I shall wear with ironic pride at my next AI panel or conference talk.",
+      "url": "https://x.com/andymac3d/status/2089783706055594361"
+    },
+    {
+      "name": "Stephen R. C. Hicks",
+      "handle": "@SRCHicks",
+      "role": "Operator",
+      "org": "NICON",
+      "when": "Sep 2026",
+      "quote": "I will be giving a talk in Porto, Portugal this coming week at NICON.",
+      "url": "https://x.com/SRCHicks/status/2098784735128440954"
+    },
+    {
+      "name": "Tiago Gonçalves",
+      "handle": "@GalvesTiago",
+      "role": "Employee",
+      "org": "Loka",
+      "when": "Sep 2026",
+      "quote": "I'll be taking the stage at the Sword AI Summit 2026 in Porto on October 3rd!",
+      "url": "https://x.com/GalvesTiago/status/2094815405697114297"
+    }
+  ],
+  "events": [
+    {
+      "name": "Hangout #57 | Reverse PITCH!",
+      "startsAt": "2026-11-25T17:30:00+00:00",
+      "place": "Edifício Transparente, Via do Castelo do Queijo",
+      "city": "Porto",
+      "price": "Free",
+      "url": "https://luma.com/j9dh7fpx",
+      "note": "Investors pitch themselves to founders. Last Hangout of the year. Also online and in Lisbon."
+    },
+    {
+      "name": "BEYOND AI, Porto Edition",
+      "startsAt": "2026-12-03T00:00:00+00:00",
+      "place": "Terminal de Cruzeiros do Porto de Leixões",
+      "city": "Matosinhos",
+      "price": "Invite",
+      "url": "https://x.com/AGIBOT_EU/status/2123773118317580690",
+      "note": "Physical AI and humanoid robotics, with live demos. Private event for leaders. Organized by SDATA AI and AGIBOT EU."
+    },
+    {
+      "name": "BPCC AI Connect",
+      "startsAt": "2026-12-04T17:30:00+00:00",
+      "place": "Católica Porto SBE",
+      "city": "Porto",
+      "price": "Members free · Non-members €20+VAT",
+      "url": "https://bpcc.pt/events/bpcc-ai-connect-from-what-ai-says-to-what-ai-does-4-december-2026-1730-2000-catolica-porto-sbe-%C2%B7-session-in-english/",
+      "note": "From what AI says to what AI does. Session in English with Ricardo Ribeiro. Topics voted by registrants."
+    }
+  ]
+}

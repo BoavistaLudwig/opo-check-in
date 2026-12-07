@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #f3efe6;
+  --color-card: #faf7f2;
+  --color-ink: #14202b;
+  --color-muted: #3f4e5a;
+  --color-faint: #6a7884;
+  --color-line: #e4dacc;
+  --color-tile: #1c4e7a;
+  --color-tile-deep: #123552;
+  --color-glaze: #d5e4f0;
+  --color-clay: #c4622d;
+
+  --shadow-border:
+    0px 0px 0px 1px rgba(20, 32, 43, 0.06),
+    0px 1px 2px -1px rgba(20, 32, 43, 0.06),
+    0px 2px 4px 0px rgba(20, 32, 43, 0.04);
+  --shadow-border-hover:
+    0px 0px 0px 1px rgba(20, 32, 43, 0.1),
+    0px 6px 16px -8px rgba(20, 32, 43, 0.16);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-paper);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-tile);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-serif {
+    font-weight: 700;
+    text-wrap: balance;
+  }
+}
+
+.surface {
+  background: var(--color-card);
+  box-shadow: var(--shadow-border);
+}
+
+.surface-hover {
+  transition: box-shadow 180ms ease;
+}
+
+.surface-hover:hover {
+  box-shadow: var(--shadow-border-hover);
+}
+
+.hero-scrim {
+  background: rgba(18, 53, 82, 0.78);
+}
+
+.opo-ticket-popup .maplibregl-popup-content {
+  background: #f3efe6;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #161514;
+  box-shadow: 0 8px 24px rgba(20, 32, 43, 0.12);
+}
+.opo-ticket-popup .maplibregl-popup-tip {
+  border-top-color: #f3efe6;
+}
+.opo-ticket-popup .maplibregl-popup-close-button {
+  color: #6a7884;
+  font-size: 16px;
+}
+.opo-ticket-name {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+}
+.opo-ticket-tag {
+  margin-top: 2px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.opo-ticket-line {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #3f4e5a;
+}
+.opo-ticket dl {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+.opo-ticket dt {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6a7884;
+}
+.opo-ticket dd {
+  font-size: 12px;
+  font-weight: 600;
+}
+.opo-ticket-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+.opo-ticket-actions a,
+.opo-ticket-actions button {
+  color: #1c4e7a;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (min-width: 64rem) {
+  .hero-scrim {
+    background: linear-gradient(
+      90deg,
+      rgba(18, 53, 82, 0.9) 0%,
+      rgba(18, 53, 82, 0.62) 42%,
+      rgba(18, 53, 82, 0.28) 100%
+    );
+  }
+}

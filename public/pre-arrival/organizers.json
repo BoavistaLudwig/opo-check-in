@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Pixelmatters",
+    "oneLiner": "Digital product studio running the AI Show & Tell series and Coworking Builders Days; founding partner of Porto AI Week.",
+    "categories": ["AI", "TECH"],
+    "cadence": "Irregular",
+    "usualVenue": "Pixelmatters, Av. dos Aliados 168",
+    "platform": "Luma",
+    "people": [],
+    "contactUrl": "https://luma.com/ai-show-and-tell-porto-july2026",
+    "events": [
+      {
+        "date": "2026-11-25",
+        "name": "AI Show & Tell #4",
+        "venue": "Pixelmatters",
+        "url": "https://x.com/pixelmatters_/status/2123058003511480762"
+      },
+      {
+        "date": "2026-09-16",
+        "name": "AI Show & Tell #3 + Coworking Day",
+        "venue": "Pixelmatters",
+        "url": "https://luma.com/ljhwdppc"
+      },
+      {
+        "date": "2026-07-01",
+        "name": "AI Show & Tell #2",
+        "venue": "Pixelmatters",
+        "url": "https://luma.com/ai-show-and-tell-porto-july2026"
+      }
+    ],
+    "source": "https://luma.com/ljhwdppc",
+    "lastVerified": "2026-12",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "UPTEC",
+    "oneLiner": "University of Porto science and technology park. Runs Community Gatherings and Cheers welcome events for new startups.",
+    "categories": ["STARTUP", "NETWORKING"],
+    "cadence": "Irregular",
+    "usualVenue": "UPTEC Baixa or Asprela",
+    "platform": "Eventbrite",
+    "people": [],
+    "contactUrl": "https://uptec.up.pt/",
+    "events": [
+      {
+        "date": "2026-09-17",
+        "name": "Cheers Baixa",
+        "venue": "UPTEC Baixa",
+        "url": "https://www.agenda-porto.pt/en/evento/cheers-baixa/"
+      },
+      {
+        "date": "2026-07-22",
+        "name": "Community Gathering: Sustainability Edition",
+        "venue": "UPTEC Baixa",
+        "url": "https://uptec.up.pt/en/events/agenda/community-gathering-sustainability-edition-2026"
+      },
+      {
+        "date": "2026-04-08",
+        "name": "Cheers UPTEC Asprela I",
+        "venue": "UPTEC Asprela I",
+        "url": "https://www.meetup.com/351-the-portuguese-startup-association/events/313831045/"
+      }
+    ],
+    "source": "https://uptec.up.pt/?p=17101",
+    "lastVerified": "2026-12",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "Porto Codes",
+    "oneLiner": "Monthly meetup for local and international programming enthusiasts. Talks are recorded with consent. Dinner after talks, then ice cream at Santini, rain or shine.",
+    "categories": ["TECH"],
+    "cadence": "Monthly",
+    "usualVenue": "Porto i/o Downtown, FEUP, Significa",
+    "platform": "Meetup",
+    "people": [
+      { "name": "Ricardo M.", "role": "Host" },
+      { "name": "Hugo P.", "role": "Host" }
+    ],
+    "contactUrl": "https://invite.porto.codes",
+    "events": [
+      {
+        "date": "2025-05-24",
+        "name": "Home Assistant Community Day - Porto",
+        "venue": "LCD Porto, Matosinhos",
+        "url": "https://www.meetup.com/porto-rb/"
+      },
+      {
+        "date": "2024-01-25",
+        "name": "Porto Codes - New year",
+        "venue": "Significa",
+        "url": "https://www.meetup.com/porto-rb/"
+      },
+      {
+        "date": "2023-09-28",
+        "name": "Porto Codes",
+        "venue": "Estambul Doner Kebap",
+        "url": "https://www.meetup.com/porto-rb/"
+      }
+    ],
+    "source": "https://www.meetup.com/portocodes/events/rsjhnqyzkbpb/",
+    "lastVerified": "2026-12",
+    "status": "QUIET"
+  }
+]
