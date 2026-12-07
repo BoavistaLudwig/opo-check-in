@@ -460,18 +460,32 @@ function ArrivalRow({ item, index }: { item: CheckIn; index: number }) {
   const role = boardRole(item.role);
   const status = "LANDED";
   return (
-    <li className="border-t border-[#2a2826] px-4 py-2">
-      <div className="grid grid-cols-[5.5rem_1fr_5.5rem] items-center gap-2 sm:grid-cols-[5.5rem_5rem_1fr_6.5rem_5.5rem]">
+    <li className="border-t border-[#2a2826]">
+      <a
+        href={item.url}
+        target="_blank"
+        rel="noreferrer"
+        aria-label={`Open ${item.name}'s post on X`}
+        className="group relative grid grid-cols-[5.5rem_1fr_5.5rem] items-center gap-2 px-4 py-2 transition-colors duration-150 hover:bg-[#1E1C1A] focus-visible:bg-[#1E1C1A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A33D] focus-visible:ring-inset motion-reduce:transition-none sm:grid-cols-[5.5rem_5rem_1fr_6.5rem_5.5rem]"
+      >
+        <span
+          className="pointer-events-none absolute inset-y-0 left-0 w-0.5 origin-center scale-y-0 bg-[#E8A33D] transition-transform duration-150 group-hover:scale-y-100 group-focus-visible:scale-y-100 motion-reduce:transition-none"
+          aria-hidden="true"
+        />
         <FlapText text={time} delay={index * 0.15} />
-        <a href={item.url} target="_blank" rel="noreferrer" className="hidden sm:block">
+        <span className="hidden sm:block">
           <FlapText text={flight} delay={index * 0.15 + 0.05} />
-        </a>
+        </span>
         <FlapText text={item.name.toUpperCase().slice(0, 16)} delay={index * 0.15 + 0.1} />
         <span className="hidden sm:block">
           <FlapText text={role} delay={index * 0.15 + 0.15} />
         </span>
         <FlapText text={status} delay={index * 0.15 + 0.2} color="#7BC47F" />
-      </div>
+        <ArrowUpRight
+          className="pointer-events-none absolute right-3 top-1/2 size-4 -translate-y-1/2 text-[#E8A33D] opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none"
+          aria-hidden="true"
+        />
+      </a>
     </li>
   );
 }
@@ -521,7 +535,7 @@ function FlapText({ text, delay = 0, color = "#EDE6D6" }: { text: string; delay?
       {shown.split("").map((ch, i) => (
         <span
           key={i}
-          className="relative inline-block min-w-[0.7em] bg-[#211F1C] px-0.5 text-center"
+          className="relative inline-block min-w-[0.7em] bg-[#211F1C] px-0.5 text-center transition-colors duration-150 group-hover:bg-[#2A2724] group-focus-visible:bg-[#2A2724] motion-reduce:transition-none"
           style={{ color }}
         >
           {ch === " " ? "\u00a0" : ch}
