@@ -1,5 +1,5 @@
 {
-  "checkinsUpdatedAt": "2026-12-06T09:00:00+00:00",
+  "checkinsUpdatedAt": "2026-12-07T08:27:19.910Z",
   "now": [
     {
       "name": "Henrique Cruz",
@@ -10,6 +10,16 @@
       "quote": "Yesterday we had our first @Superhuman meetup in Porto, and it was a blast!",
       "url": "https://x.com/HenrM_Cruz/status/2128792221646221739",
       "postedOn": "2026-12-04"
+    },
+    {
+      "name": "Flavio Amiel",
+      "handle": "@fba",
+      "role": "Founder",
+      "org": "Roborank",
+      "when": "6 Dec 2026",
+      "quote": "Bits of life in Porto",
+      "url": "https://x.com/fba/status/2129624849475866906",
+      "postedOn": "2026-12-06"
     }
   ],
   "past": [
@@ -476,6 +486,15 @@
       "price": "Invite",
       "url": "https://luma.com/4r2mxxav",
       "note": "Deep-tech accelerator demo day. Startups pitch to investors and partners."
+    },
+    {
+      "name": "Builders Camp IRL Porto: Building with AI, powered by Base44",
+      "startsAt": "2026-12-17T17:00:00+00:00",
+      "place": "Founders Founders",
+      "city": "Porto",
+      "price": "Free",
+      "url": "https://luma.com/8nq0nnvs",
+      "note": "Hosted by Builders Camp, Founders Founders & Base44. 17:00–20:00. Show-and-tells by Inês Lopes (Pixelmatters), André Lago (Supermodular) and Ricardo Ribeiro (Sonae MC, Continente MCP), then panel and Q&A. Registration on Luma."
     }
   ]
 }
