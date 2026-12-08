@@ -57,7 +57,7 @@ const PAGE_LINKS: Record<PageId, [string, string][]> = {
 export function SiteHeader({ page }: { page: PageId }) {
   const links = PAGE_LINKS[page];
   return (
-    <header className="sticky top-0 z-10 border-b border-line bg-paper/90 backdrop-blur-md">
+    <header className="sticky top-0 z-[100] border-b border-line bg-paper/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-5">
         <div className="flex items-center">
           <a href={sitePath("/")} aria-label="OPO" className="mr-3 inline-flex items-center">
@@ -98,14 +98,11 @@ export function SiteFooter({
   return (
     <footer className="border-t border-line">
       <div className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-5 py-10">
-        <div className="flex items-start gap-3">
-          <div className="mt-0.5 shrink-0">{NEW_LOGO}</div>
-          <div>
-            <p className="font-serif text-xl text-ink">OPO</p>
-            <p className="mt-1 max-w-md text-sm text-muted">
-              An automated guide to Porto's startup scene: who's in town, what's on, and what's worth bringing home. Kept current by one Grok bot.
-            </p>
-          </div>
+        <div>
+          <p className="font-serif text-xl text-ink">OPO</p>
+          <p className="mt-1 max-w-md text-sm text-muted">
+            An automated guide to Porto's startup scene: who's in town, what's on, and what's worth bringing home. Kept current by one Grok bot.
+          </p>
         </div>
         <nav className="flex gap-4 text-sm">
           <a href={sitePath("/")} className="text-tile hover:underline">Check-In</a>

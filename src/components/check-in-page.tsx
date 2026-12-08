@@ -115,7 +115,7 @@ export function CheckInPage({ board }: { board: Board }) {
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
               Cafés where working on a laptop is welcome. Get things done outside an office, surrounded by locals, students, other entrepreneurs and families.
             </p>
-            <ul className="mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2">
+            <ul className="isolate mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2">
               <CoffeeCard
                 href="https://www.google.com/maps/place/Caf%C3%A9+Casa+da+Musica/@41.1586328,-8.6335645,703m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2465e7e3e6c11f:0x54eb9c9fd2ba9ac5!8m2!3d41.1586288!4d-8.6309842!16s%2Fg%2F11hzkf7klc?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
                 n="01"
