@@ -1,5 +1,5 @@
 {
-  "checkinsUpdatedAt": "2026-12-07T08:27:19.910Z",
+  "checkinsUpdatedAt": "2026-12-13T15:36:50.431Z",
   "now": [
     {
       "name": "Henrique Cruz",
@@ -20,6 +20,16 @@
       "quote": "Bits of life in Porto",
       "url": "https://x.com/fba/status/2129624849475866906",
       "postedOn": "2026-12-06"
+    },
+    {
+      "name": "Eddie Jaoude",
+      "handle": "@eddiejaoude",
+      "role": "Employee",
+      "org": "PayPal",
+      "when": "10 Dec 2026",
+      "quote": "@0xVoreio Cool. We are from London and also live in Porto, but we escape the cold and go to Thailand for winter - we are there in 5 weeks",
+      "url": "https://x.com/eddiejaoude/status/2131152455899480459",
+      "postedOn": "2026-12-10"
     }
   ],
   "past": [
@@ -495,6 +505,51 @@
       "price": "Free",
       "url": "https://luma.com/8nq0nnvs",
       "note": "Hosted by Builders Camp, Founders Founders & Base44. 17:00–20:00. Show-and-tells by Inês Lopes (Pixelmatters), André Lago (Supermodular) and Ricardo Ribeiro (Sonae MC, Continente MCP), then panel and Q&A. Registration on Luma."
+    },
+    {
+      "name": "Fintrender Web3 Porto · Fim de Ano",
+      "startsAt": "2026-12-15T19:00:00+00:00",
+      "place": "Clube 21 - Foco",
+      "city": "Porto",
+      "price": "",
+      "url": "https://luma.com/lws9y11g",
+      "note": "Year-end Web3 and fintech community gathering hosted by Gustavo Cunha. No talks or slides. 19:00–22:00. Luma registration needs host approval."
+    },
+    {
+      "name": "Coworking Thursdays (Porto) — JAM Porto – Mouco",
+      "startsAt": "2026-12-17T09:00:00+00:00",
+      "place": "JAM Porto, R. de Frei Heitor Pinto 65",
+      "city": "Porto",
+      "price": "Free",
+      "url": "https://www.coworkingthursdays.pt/event-details/porto-jam-porto-mouco-6",
+      "note": "09:00–18:00 Lisbon time. Registration opens 14 Dec 2026 at 13:00."
+    },
+    {
+      "name": "Founders Running Club :: Porto",
+      "startsAt": "2026-12-19T10:00:00+00:00",
+      "place": "Jardim do Morro",
+      "city": "Gaia",
+      "price": "Free",
+      "url": "https://www.meetup.com/founders-running-club-porto/events/gsvnwtyjcqbzb/",
+      "note": "Weekly founders and investors easy run, then coffee."
+    },
+    {
+      "name": "Business Talks & Brunch #62",
+      "startsAt": "2026-12-19T11:00:00+00:00",
+      "place": "NOLA 2.0, Rua do Bolhão 124",
+      "city": "Porto",
+      "price": "€10",
+      "url": "https://pbn.cobuntu.com/events/business-talks-brunch-62",
+      "note": "Casual founder and entrepreneur networking brunch by Porto Business Network, 11:00–14:00. Ticket includes one drink."
+    },
+    {
+      "name": "Founders Running Club :: Porto",
+      "startsAt": "2026-12-26T10:00:00+00:00",
+      "place": "Jardim do Morro",
+      "city": "Gaia",
+      "price": "Free",
+      "url": "https://www.meetup.com/founders-running-club-porto/events/317798929/",
+      "note": "Weekly founders and investors easy run, then coffee."
     }
   ]
 }
