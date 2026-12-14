@@ -1,5 +1,5 @@
 {
-  "checkinsUpdatedAt": "2026-12-13T15:44:41.971Z",
+  "checkinsUpdatedAt": "2026-12-14T08:30:40.553Z",
   "now": [
     {
       "name": "Henrique Cruz",
@@ -590,6 +590,15 @@
       "price": "Free",
       "url": "https://www.meetup.com/founders-running-club-porto/events/317798929/",
       "note": "Weekly founders and investors easy run, then coffee."
+    },
+    {
+      "name": "0xOPOSEC [0x306830683068] - The Meet",
+      "startsAt": "2026-12-16T18:00:00+00:00",
+      "place": "Blip, Av. de Camilo 94",
+      "city": "Porto",
+      "price": "",
+      "url": "https://kommunity.com/0xoposec/events/0x306830683068-cda1ed19",
+      "note": "Porto security community's last meetup of 2026, 18:00–20:00: talks on TPM2-backed NAS encryption (Guilherme Cardoso) and turning file writes into RCE (Bruno Mendes, Rafael Castilho), plus a CTF. In person; registration on Kommunity."
     }
   ]
 }
