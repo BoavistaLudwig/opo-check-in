@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Briefcase, Coffee, Footprints, Heart, Map as MapIcon, Sparkles, Sun, Users } from "lucide-react";
-import { BREAKFAST, CATEGORIES, PLACES, RUN_ROUTE, ALIADOS, type WorkCategory } from "@/data/workcation";
+import { BREAKFAST, CATEGORIES, PLACES, RUN_ROUTE, TEAM_BUILDING, ALIADOS, type WorkCategory } from "@/data/workcation";
 import { CODE_UPDATED_AT } from "@/data/site";
 import { asset, sitePath } from "@/lib/base";
 import { SiteFooter, SiteHeader, Eyebrow } from "./layout";
@@ -163,7 +163,41 @@ export function WorkcationPage() {
           </div>
         </section>
 
-        <section id="breakfast" className="scroll-mt-20 border-t border-line bg-card">
+        <section id="team-building" className="scroll-mt-20 border-t border-line bg-card">
+          <div className="mx-auto w-full max-w-5xl px-5 py-16">
+            <Eyebrow icon={<Users className="size-3.5" aria-hidden="true" />}>Team Building</Eyebrow>
+            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Activities a team can book and use.</h2>
+            <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
+              Escape rooms, sailing, cooking, VR and more. Every place here books private groups. The Corporate tag means the place says it can tailor the session.
+            </p>
+            <ul className="mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2">
+              {TEAM_BUILDING.map((item) => (
+                <li key={item.name} className="w-72 shrink-0 snap-start">
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group block overflow-hidden rounded-2xl border border-line bg-paper shadow-sm transition-colors hover:border-tile"
+                  >
+                    <img src={asset(item.image)} alt={`${item.name} in Porto`} className="h-40 w-full object-cover" />
+                    <div className="p-4">
+                      <div className="flex items-center justify-between gap-2">
+                        <p className="font-serif text-lg text-ink">{item.name}</p>
+                        <span className="shrink-0 rounded-full bg-tile/10 px-2 py-0.5 text-[10px] tracking-widest text-tile uppercase">{item.tag}</span>
+                      </div>
+                      <p className="mt-1 text-sm text-muted">{item.oneLiner}</p>
+                      <p className="mt-2 text-xs text-faint">{item.area} · {item.size}</p>
+                      <p className="mt-2 text-xs text-muted">{item.customize}</p>
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-xs text-muted">Found by bot. Checked Dec 2026.</p>
+          </div>
+        </section>
+
+        <section id="breakfast" className="scroll-mt-20 border-t border-line">
           <div className="mx-auto w-full max-w-5xl px-5 py-16">
             <Eyebrow icon={<Coffee className="size-3.5" aria-hidden="true" />}>Breakfast</Eyebrow>
             <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Meet for breakfast, wherever you stay.</h2>
@@ -201,7 +235,7 @@ export function WorkcationPage() {
       </main>
       <SiteFooter
         checkinsUpdatedAt={CODE_UPDATED_AT}
-        photoCredits="Ribeira by bvi4092, CC BY 2.0. Map tiles by OpenFreeMap, © OpenMapTiles, data from OpenStreetMap."
+        photoCredits="Ribeira by bvi4092, CC BY 2.0. Activity photos are illustrative covers. Map tiles by OpenFreeMap, © OpenMapTiles, data from OpenStreetMap."
       />
     </div>
   );
