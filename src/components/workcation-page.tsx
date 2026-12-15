@@ -1,6 +1,6 @@
-import { useMemo, useState } from "react";
-import { Briefcase, Coffee, Footprints, Heart, Map as MapIcon, Sparkles, Sun, Users } from "lucide-react";
-import { BREAKFAST, CATEGORIES, PLACES, RUN_ROUTE, TEAM_BUILDING, ALIADOS, type WorkCategory } from "@/data/workcation";
+import { useMemo } from "react";
+import { Briefcase, Coffee, Heart, Map as MapIcon, Sparkles, Sun, Users } from "lucide-react";
+import { BREAKFAST, CATEGORIES, PLACES, TEAM_BUILDING, ALIADOS, type WorkCategory } from "@/data/workcation";
 import { CODE_UPDATED_AT } from "@/data/site";
 import { asset, sitePath } from "@/lib/base";
 import { SiteFooter, SiteHeader, Eyebrow } from "./layout";
@@ -27,7 +27,6 @@ const WHY = [
 ] as const;
 
 export function WorkcationPage() {
-  const [runNonce, setRunNonce] = useState(0);
   const counts = useMemo(() => {
     const c = Object.fromEntries(CATEGORIES.map((cat) => [cat.id, 0])) as Record<WorkCategory, number>;
     for (const place of PLACES) c[place.category] += 1;
@@ -37,12 +36,6 @@ export function WorkcationPage() {
   const play = counts.escape + counts.activity;
   const host = counts.venue;
   const walkable = PLACES.filter((p) => haversine(ALIADOS.lat, ALIADOS.lng, p.lat, p.lng) <= 2.4).length;
-  const routeKm = routeLength(RUN_ROUTE);
-
-  function showRoute() {
-    setRunNonce((value) => value + 1);
-    document.getElementById("map")?.scrollIntoView({ behavior: "smooth" });
-  }
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -123,18 +116,7 @@ export function WorkcationPage() {
           </div>
         </section>
 
-        <section id="map" className="scroll-mt-20 border-t border-line">
-          <div className="mx-auto w-full max-w-5xl px-5 py-16">
-            <Eyebrow icon={<MapIcon className="size-3.5" aria-hidden="true" />}>The Map</Eyebrow>
-            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">A walkable work-cation map of Porto.</h2>
-            <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
-              Coworking spaces, laptop-friendly cafés, escape rooms, team activities and event venues on one map. Toggle what you need and plan your team offsite on foot.
-            </p>
-            <WorkcationMap runNonce={runNonce} />
-          </div>
-        </section>
-
-        <section id="why-porto" className="scroll-mt-20 border-t border-line bg-card">
+        <section id="why-porto" className="scroll-mt-20 border-t border-line">
           <div className="mx-auto w-full max-w-5xl px-5 py-16">
             <Eyebrow icon={<Briefcase className="size-3.5" aria-hidden="true" />}>Why Porto</Eyebrow>
             <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Why Porto works for a team work-cation.</h2>
@@ -149,6 +131,17 @@ export function WorkcationPage() {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        <section id="map" className="scroll-mt-20 border-t border-line bg-card">
+          <div className="mx-auto w-full max-w-5xl px-5 py-16">
+            <Eyebrow icon={<MapIcon className="size-3.5" aria-hidden="true" />}>The Map</Eyebrow>
+            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">A walkable work-cation map of Porto.</h2>
+            <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
+              Coworking spaces, laptop-friendly cafés, escape rooms, team activities and event venues on one map. Toggle what you need and plan your team offsite on foot.
+            </p>
+            <WorkcationMap />
           </div>
         </section>
 
@@ -208,19 +201,6 @@ export function WorkcationPage() {
             <p className="mt-4 max-w-lg text-xs text-muted">
               Planning for a larger group? Morning Club also offers private breakfasts.
             </p>
-          </div>
-        </section>
-
-        <section id="run" className="scroll-mt-20 border-t border-line bg-card">
-          <div className="mx-auto w-full max-w-5xl px-5 py-16">
-            <Eyebrow icon={<Footprints className="size-3.5" aria-hidden="true" />}>Run</Eyebrow>
-            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Run Porto before work.</h2>
-            <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
-              About {routeKm.toFixed(1)} km, flat, riverside and seafront. A full-city loop from Campanhã along the Douro to the coast and back through Boavista.
-            </p>
-            <button type="button" onClick={showRoute} className={`${btn} mt-6 bg-tile !font-extrabold text-paper hover:bg-tile-deep`}>
-              Show route on map ↑
-            </button>
           </div>
         </section>
 
@@ -330,14 +310,6 @@ function haversine(lat1: number, lng1: number, lat2: number, lng2: number): numb
     Math.sin(dLat / 2) ** 2 +
     Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLng / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(a));
-}
-
-function routeLength(points: [number, number][]): number {
-  let km = 0;
-  for (let i = 1; i < points.length; i++) {
-    km += haversine(points[i - 1][0], points[i - 1][1], points[i][0], points[i][1]);
-  }
-  return km;
 }
 
 function WeekBoard() {

@@ -40,12 +40,11 @@ const PAGE_LINKS: Record<PageId, [string, string][]> = {
     ["#venues", "Venues"],
   ],
   "workcation": [
-    ["#map", "The Map"],
     ["#why-porto", "Why Porto"],
+    ["#map", "The Map"],
     ["#sample-week", "Sample Week"],
     ["#team-building", "Team Building"],
     ["#breakfast", "Breakfast"],
-    ["#run", "Run"],
   ],
   "duty-free": [
     ["#taste", "Taste"],

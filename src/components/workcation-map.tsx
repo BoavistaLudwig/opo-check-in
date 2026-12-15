@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { GeoJSONSource, Map as MlMap, Popup } from "maplibre-gl";
-import { CATEGORIES, PLACES, RUN_ROUTE, type WorkCategory, type WorkPlace } from "@/data/workcation";
+import { CATEGORIES, PLACES, type WorkCategory, type WorkPlace } from "@/data/workcation";
 
 type FeatureCollection = {
   type: "FeatureCollection";
@@ -34,9 +34,7 @@ const CATEGORY_COLOR: unknown[] = [
   "#1E4A78",
 ];
 
-type Props = { runNonce?: number };
-
-export function WorkcationMap({ runNonce = 0 }: Props) {
+export function WorkcationMap() {
   const host = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MlMap | null>(null);
   const popupRef = useRef<Popup | null>(null);
@@ -48,11 +46,9 @@ export function WorkcationMap({ runNonce = 0 }: Props) {
     activity: true,
     venue: true,
   });
-  const [showRun, setShowRun] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const [expanded, setExpanded] = useState(false);
   const [bounds, setBounds] = useState<{ west: number; south: number; east: number; north: number; center: [number, number] } | null>(null);
-  const seenNonce = useRef(0);
 
   const visible = useMemo(() => PLACES.filter((place) => on[place.category]), [on]);
   const inView = useMemo(() => {
@@ -70,13 +66,6 @@ export function WorkcationMap({ runNonce = 0 }: Props) {
     return tally;
   }, []);
   const allOn = CATEGORIES.every((cat) => on[cat.id]);
-
-  useEffect(() => {
-    if (runNonce > seenNonce.current) {
-      seenNonce.current = runNonce;
-      setShowRun(true);
-    }
-  }, [runNonce]);
 
   useEffect(() => {
     const el = host.current;
@@ -142,14 +131,6 @@ export function WorkcationMap({ runNonce = 0 }: Props) {
           clusterRadius: 40,
           clusterMaxZoom: 15,
         });
-        map.addSource("route", {
-          type: "geojson",
-          data: {
-            type: "Feature",
-            properties: {},
-            geometry: { type: "LineString", coordinates: RUN_ROUTE.map(([lat, lng]) => [lng, lat]) },
-          },
-        });
         map.addSource("rings", { type: "geojson", data: EMPTY });
 
         map.addLayer({
@@ -178,13 +159,6 @@ export function WorkcationMap({ runNonce = 0 }: Props) {
             "text-anchor": "center",
           },
           paint: { "text-color": "#161514", "text-halo-color": "#F3EFE6", "text-halo-width": 1.2 },
-        });
-        map.addLayer({
-          id: "route",
-          type: "line",
-          source: "route",
-          layout: { visibility: "none", "line-cap": "round", "line-join": "round" },
-          paint: { "line-color": "#1E4A78", "line-width": 3, "line-dasharray": [2, 2] },
         });
         map.addLayer({
           id: "clusters",
@@ -326,7 +300,6 @@ export function WorkcationMap({ runNonce = 0 }: Props) {
     if (!map || !ready) return;
     const source = map.getSource("places") as GeoJSONSource | undefined;
     source?.setData(placesCollection(visible));
-    map.setLayoutProperty("route", "visibility", showRun ? "visible" : "none");
     if (selectedRef.current && !visible.some((place) => place.id === selectedRef.current)) popupRef.current?.remove();
     if (!visible.length) return;
     const bounds = visible.reduce(
@@ -347,7 +320,7 @@ export function WorkcationMap({ runNonce = 0 }: Props) {
       { padding: 60, maxZoom: fitted.current ? 15 : 13.5, duration: fitted.current ? 500 : 0 },
     );
     fitted.current = true;
-  }, [visible, showRun, ready]);
+  }, [visible, ready]);
 
   function openFromList(id: string) {
     const opener = (host.current as HTMLDivElement & { openPlace?: (id: string) => void } | null)?.openPlace;
@@ -378,16 +351,6 @@ export function WorkcationMap({ runNonce = 0 }: Props) {
             <span className="tabular-nums text-faint">{counts[cat.id]}</span>
           </button>
         ))}
-        <button
-          type="button"
-          onClick={() => setShowRun((value) => !value)}
-          className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-3 py-1.5 text-xs font-medium ${
-            showRun ? "border-ink bg-card text-ink" : "border-line bg-paper text-muted"
-          }`}
-        >
-          <span className="size-2 rounded-full bg-[#1E4A78]" aria-hidden="true" />
-          Running route
-        </button>
       </div>
       <div className="mt-4 h-[70vh] w-full overflow-hidden rounded-2xl border border-[#E6E0D4] shadow-[0_8px_24px_rgba(20,32,43,0.06)] md:h-[560px]">
         <div ref={host} className="h-full w-full" />
