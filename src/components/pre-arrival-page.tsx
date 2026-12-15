@@ -94,7 +94,7 @@ export function PreArrivalPage() {
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
               A few of the companies that put Porto on the map. The full directory lives on the ScaleUp Porto map.
             </p>
-            <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <ul className="mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2">
               {STARTUPS.map((s) => (
                 <StartupCard key={s.name} item={s} />
               ))}
@@ -116,7 +116,7 @@ export function PreArrivalPage() {
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
               Funds based in Porto that actively invest in early-stage startups. Know the ticket size and focus before you reach out.
             </p>
-            <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2">
               {INVESTORS.map((i) => (
                 <InvestorCard key={i.name} item={i} />
               ))}
@@ -131,7 +131,7 @@ export function PreArrivalPage() {
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
               The communities and people behind Porto's meetups, talks and startup nights. Planning your own event? Co-host, sponsor or speak with someone who already has the audience.
             </p>
-            <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            <ul className="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4">
               {[...ORGANIZERS]
                 .sort((a, b) => (b.events[0]?.date ?? "").localeCompare(a.events[0]?.date ?? ""))
                 .map((o) => (
@@ -219,7 +219,7 @@ function CheckRow({ n, label, section, count, href }: { n: string; label: string
 
 function StartupCard({ item }: { item: Startup }) {
   return (
-    <li className="surface rounded-2xl p-4">
+    <li className="surface w-64 shrink-0 snap-start rounded-2xl p-4">
       <p className="font-serif text-base text-ink">{item.name}</p>
       <p className="mt-1 text-sm text-muted">{item.oneLiner}</p>
       <div className="mt-2 flex items-center justify-between">
@@ -233,7 +233,7 @@ function StartupCard({ item }: { item: Startup }) {
 
 function InvestorCard({ item }: { item: Investor }) {
   return (
-    <li className="surface rounded-2xl p-5">
+    <li className="surface w-80 shrink-0 snap-start rounded-2xl p-5">
       <p className="font-serif text-xl text-ink">{item.name}</p>
       {item.curation === "bot" ? <p className="mt-1 text-[10px] text-muted">Found by bot</p> : null}
       <dl className="mt-3 grid grid-cols-2 gap-2 text-xs">
@@ -289,7 +289,7 @@ function OrganizerCard({ item }: { item: Organizer }) {
   const last = item.events[0];
   const log = item.events.slice(0, 3);
   return (
-    <li className="surface flex flex-col rounded-2xl p-5">
+    <li className="surface flex w-[26rem] shrink-0 snap-start flex-col rounded-2xl p-5">
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="font-serif text-xl text-ink">{item.name}</p>
