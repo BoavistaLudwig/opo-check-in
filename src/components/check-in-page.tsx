@@ -172,6 +172,13 @@ export function CheckInPage({ board }: { board: Board }) {
                 seats="~20 seats"
                 image="/workcation/pret-aliados.jpg"
               />
+              <CoffeeCard
+                href="https://www.google.com/maps/search/?api=1&query=Santander%20WorkCaf%C3%A9%20Rua%20de%20J%C3%BAlio%20Dinis%20818%20Porto"
+                n="09"
+                name="Santander WorkCafé (Júlio Dinis)"
+                seats="Mon–Fri 08:30–18:00"
+                image="/santander-workcafe.jpg"
+              />
             </ul>
           </div>
         </section>
@@ -180,7 +187,7 @@ export function CheckInPage({ board }: { board: Board }) {
 
       <SiteFooter
         checkinsUpdatedAt={board.checkinsUpdatedAt}
-        photoCredits="Ribeira by lumoplank, public domain. Old town by bvi4092, CC BY 2.0. Foz by Rititaneves, CC BY-SA 3.0. Matosinhos by Vitor Oliveira, CC BY-SA 2.0. Café and venue photos from public sources."
+        photoCredits="Ribeira by lumoplank, public domain. Old town by bvi4092, CC BY 2.0. Foz by Rititaneves, CC BY-SA 3.0. Matosinhos by Vitor Oliveira, CC BY-SA 2.0. Café and venue photos from public sources. Santander WorkCafé mark from Santander Portugal."
       />
     </div>
   );
