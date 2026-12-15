@@ -176,7 +176,7 @@ export function CheckInPage({ board }: { board: Board }) {
                 href="https://www.google.com/maps/search/?api=1&query=Santander%20WorkCaf%C3%A9%20Rua%20de%20J%C3%BAlio%20Dinis%20818%20Porto"
                 n="09"
                 name="Santander WorkCafé (Júlio Dinis)"
-                seats="Mon–Fri 08:30–18:00"
+                seats="~40 seats"
                 image="/santander-workcafe.jpg"
               />
             </ul>
