@@ -20,7 +20,7 @@ const WEEK = [
 const WHY = [
   ["Walkable", "The centre, the river and most of what you need are a short walk apart."],
   ["Safe", "Relaxed streets, day and night, with or without kids."],
-  ["Affordable", "Good food, good coffee and good rooms for less than most European capitals."],
+  ["Plug and play", "Rooms, cafés and activities you can book and use without a local fix."],
   ["Ocean and river", "Surf at Matosinhos, sunsets at Foz, boat trips on the Douro."],
   ["Easy to reach", "Direct flights from across Europe and beyond, with the airport a short metro ride from the centre."],
   ["Always something on", "Festivals, markets, concerts and a startup scene that meets every week."],
@@ -51,7 +51,7 @@ export function WorkcationPage() {
         "@type": "TouristDestination",
         name: "Porto",
         description:
-          "A compact, walkable city for team workcations, company retreats and family-friendly workations.",
+          "A compact, walkable city for team work-cations, company retreats and family-friendly workations.",
         url: "https://opo.check-in/workcation",
       },
       ...CATEGORIES.map((cat) => ({
@@ -83,11 +83,11 @@ export function WorkcationPage() {
           <div className="relative mx-auto w-full max-w-5xl px-5 py-16 sm:py-24">
             <p className="inline-flex items-center gap-2 text-xs font-medium tracking-widest text-glaze uppercase">
               <Sun className="size-3.5" aria-hidden="true" />
-              Workcation
+              Work-Cation
             </p>
             <h1 className="mt-4 max-w-xl font-serif text-5xl leading-none">Work here. Stay a while.</h1>
             <p className="mt-5 max-w-md text-base text-glaze">
-              Porto is made for team workcations: compact, safe, affordable and easy to reach. Bring the team, bring the family, and plan the whole week on foot.
+              Porto is made for team work-cations: walkable, safe, ready for plug and play. Bring the team, bring the family, and plan the whole week on foot.
             </p>
             <GroupBooking work={work} play={play} host={host} />
             <ul className="mt-12 grid max-w-2xl gap-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
@@ -126,7 +126,7 @@ export function WorkcationPage() {
         <section id="map" className="scroll-mt-20 border-t border-line">
           <div className="mx-auto w-full max-w-5xl px-5 py-16">
             <Eyebrow icon={<MapIcon className="size-3.5" aria-hidden="true" />}>The Map</Eyebrow>
-            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">A walkable workcation map of Porto.</h2>
+            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">A walkable work-cation map of Porto.</h2>
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
               Coworking spaces, laptop-friendly cafés, escape rooms, team activities and event venues on one map. Toggle what you need and plan your team offsite on foot.
             </p>
@@ -137,7 +137,7 @@ export function WorkcationPage() {
         <section id="why-porto" className="scroll-mt-20 border-t border-line bg-card">
           <div className="mx-auto w-full max-w-5xl px-5 py-16">
             <Eyebrow icon={<Briefcase className="size-3.5" aria-hidden="true" />}>Why Porto</Eyebrow>
-            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Why Porto works for a team workation.</h2>
+            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Why Porto works for a team work-cation.</h2>
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
               A city small enough to walk and big enough never to run out of things to do. Teams get focus, families get a holiday, and nobody needs a car.
             </p>
@@ -256,7 +256,7 @@ function GroupBooking({ work, play, host }: { work: number; play: number; host: 
       <div className="relative flex-[7] bg-[#F5F0E6] px-5 py-4 text-ink">
         <div className="flex items-center justify-between text-[10px] tracking-widest text-muted uppercase">
           <span>Group booking</span>
-          <span>Workcation class</span>
+          <span>Work-Cation class</span>
         </div>
         <ul className="mt-3 divide-y divide-line">
           <Row n="01" label="Work" section="Coworking & cafés" count={work} href="#map" />

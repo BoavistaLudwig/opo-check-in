@@ -68,7 +68,7 @@ export function SiteHeader({ page }: { page: PageId }) {
             <span className="hidden h-5 w-px bg-line sm:block" aria-hidden="true" />
             <a href={sitePath("/pre-arrival")} className={page === "pre-arrival" ? "border-b-2 border-tile text-ink" : "text-muted"}>Pre-Arrival</a>
             <span className="hidden h-5 w-px bg-line sm:block" aria-hidden="true" />
-            <a href={sitePath("/workcation")} className={page === "workcation" ? "border-b-2 border-tile text-ink" : "text-muted"}>Workcation</a>
+            <a href={sitePath("/workcation")} className={page === "workcation" ? "border-b-2 border-tile text-ink" : "text-muted"}>Work-Cation</a>
             <span className="hidden h-5 w-px bg-line sm:block" aria-hidden="true" />
             <a href={sitePath("/duty-free")} className={page === "duty-free" ? "border-b-2 border-tile text-ink" : "text-muted"}>Duty Free</a>
           </nav>
@@ -107,7 +107,7 @@ export function SiteFooter({
         <nav className="flex gap-4 text-sm">
           <a href={sitePath("/")} className="text-tile hover:underline">Check-In</a>
           <a href={sitePath("/pre-arrival")} className="text-tile hover:underline">Pre-Arrival</a>
-          <a href={sitePath("/workcation")} className="text-tile hover:underline">Workcation</a>
+          <a href={sitePath("/workcation")} className="text-tile hover:underline">Work-Cation</a>
           <a href={sitePath("/duty-free")} className="text-tile hover:underline">Duty Free</a>
           <a href={sitePath("/about")} className="text-tile hover:underline">About</a>
         </nav>
