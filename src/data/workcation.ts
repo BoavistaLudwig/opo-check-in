@@ -33,18 +33,6 @@ export const CATEGORIES: {
 
 export const ALIADOS = { lat: 41.14685, lng: -8.61114 };
 
-export const BREAKFAST = {
-  name: "Morning Club",
-  oneLiner: "Book breakfast at top hotels like a restaurant table: pick the hotel, the time and how many people.",
-  hotels: 19,
-  priceRange: "€15–45 pp",
-  served: "~07:00–11:00",
-  guestsRequired: false,
-  url: "https://www.morningclub.pt/en/porto",
-  source: "https://www.morningclub.pt/en/porto",
-  lastVerified: "2026-12",
-};
-
 /** Campanhã → Douro riverfront → Foz → Matosinhos → Av. da Boavista back through the city. Approximate, stored, not live-geocoded. */
 export const RUN_ROUTE: [number, number][] = [
   [41.1488, -8.5865],
@@ -604,6 +592,20 @@ export type TeamActivity = {
 };
 
 export const TEAM_BUILDING: TeamActivity[] = [
+  {
+    name: "Morning Club",
+    oneLiner: "Book breakfast at top hotels like a restaurant table: pick the hotel, the time and how many people.",
+    size: "€15–45 pp",
+    tag: "Corporate",
+    customize: "19 hotels, ~07:00–11:00, no overnight stay needed",
+    area: "Porto & Gaia",
+    url: "https://www.morningclub.pt/en/porto",
+    maps: "https://www.morningclub.pt/en/porto",
+    image: "/workcation/morning-club.jpg",
+    source: "https://www.morningclub.pt/en/porto",
+    lastVerified: "2026-12",
+    curation: "picked",
+  },
   {
     name: "BBDouro",
     oneLiner: "A three-hour sailing regatta with skippers and a debrief.",

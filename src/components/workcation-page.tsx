@@ -1,6 +1,6 @@
 import { useMemo } from "react";
-import { Briefcase, Coffee, Heart, Map as MapIcon, Sparkles, Sun, Users } from "lucide-react";
-import { BREAKFAST, CATEGORIES, PLACES, TEAM_BUILDING, ALIADOS, type WorkCategory } from "@/data/workcation";
+import { Briefcase, Heart, Map as MapIcon, Sparkles, Sun, Users } from "lucide-react";
+import { CATEGORIES, PLACES, TEAM_BUILDING, ALIADOS, type WorkCategory } from "@/data/workcation";
 import { CODE_UPDATED_AT } from "@/data/site";
 import { asset, sitePath } from "@/lib/base";
 import { SiteFooter, SiteHeader, Eyebrow } from "./layout";
@@ -190,20 +190,6 @@ export function WorkcationPage() {
           </div>
         </section>
 
-        <section id="breakfast" className="scroll-mt-20 border-t border-line">
-          <div className="mx-auto w-full max-w-5xl px-5 py-16">
-            <Eyebrow icon={<Coffee className="size-3.5" aria-hidden="true" />}>Breakfast</Eyebrow>
-            <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Meet for breakfast, wherever you stay.</h2>
-            <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
-              Some of the team takes an apartment with the kids, others want a quiet hotel room. Every morning, everyone can still sit down together at one of Porto's best hotel breakfasts, without being a guest.
-            </p>
-            <BreakfastPass />
-            <p className="mt-4 max-w-lg text-xs text-muted">
-              Planning for a larger group? Morning Club also offers private breakfasts.
-            </p>
-          </div>
-        </section>
-
         <section className="border-t border-line">
           <div className="mx-auto flex w-full max-w-5xl flex-col items-start gap-4 px-5 py-16 sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-md font-serif text-2xl text-ink">Planning the trip? Start with Pre-Arrival.</p>
@@ -217,49 +203,6 @@ export function WorkcationPage() {
         checkinsUpdatedAt={CODE_UPDATED_AT}
         photoCredits="Ribeira by bvi4092, CC BY 2.0. Activity photos are illustrative covers. Map tiles by OpenFreeMap, © OpenMapTiles, data from OpenStreetMap."
       />
-    </div>
-  );
-}
-
-function BreakfastPass() {
-  return (
-    <div className="mt-8 flex max-w-xl flex-col overflow-hidden rounded-2xl shadow-lg sm:flex-row">
-      <div className="relative flex-[7] bg-[#F5F0E6] px-5 py-4 text-ink">
-        <div className="flex items-center justify-between text-[10px] tracking-widest text-muted uppercase">
-          <span>Breakfast pass</span>
-          <span>Porto & Gaia</span>
-        </div>
-        <p className="mt-3 font-serif text-2xl text-ink">{BREAKFAST.name}</p>
-        <p className="mt-1 text-sm text-muted">{BREAKFAST.oneLiner}</p>
-        <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-xs sm:grid-cols-4">
-          <div>
-            <dt className="tracking-widest text-muted uppercase">Hotels</dt>
-            <dd className="mt-0.5 font-medium">{BREAKFAST.hotels}</dd>
-          </div>
-          <div>
-            <dt className="tracking-widest text-muted uppercase">Price</dt>
-            <dd className="mt-0.5 font-medium">{BREAKFAST.priceRange}</dd>
-          </div>
-          <div>
-            <dt className="tracking-widest text-muted uppercase">Served</dt>
-            <dd className="mt-0.5 font-medium">{BREAKFAST.served}</dd>
-          </div>
-          <div>
-            <dt className="tracking-widest text-muted uppercase">Guests</dt>
-            <dd className="mt-0.5 font-medium">Not required</dd>
-          </div>
-        </dl>
-        <p className="mt-3 text-xs text-muted">Some hotels add spa access, no overnight stay needed.</p>
-      </div>
-      <a
-        href={BREAKFAST.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="group relative flex flex-[3] flex-col items-center justify-center bg-tile px-4 py-5 text-center text-paper transition-transform hover:translate-x-0.5 hover:-translate-y-0.5 sm:border-l sm:border-dashed sm:border-paper/40"
-      >
-        <span className="text-[10px] tracking-widest uppercase">Gate</span>
-        <span className="mt-1 font-serif text-lg leading-tight">Book a table →</span>
-      </a>
     </div>
   );
 }
@@ -331,7 +274,7 @@ function WeekBoard() {
               <span className="text-[#E8A33D]">{day}</span>
               <span>{team.startsWith("Team breakfast") ? (
                 <>
-                  <a href="#breakfast" className="underline">Team breakfast</a>
+                  <a href="#team-building" className="underline">Team breakfast</a>
                   {team.slice("Team breakfast".length)}
                 </>
               ) : team}</span>

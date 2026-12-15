@@ -44,7 +44,6 @@ const PAGE_LINKS: Record<PageId, [string, string][]> = {
     ["#map", "The Map"],
     ["#sample-week", "Sample Week"],
     ["#team-building", "Team Building"],
-    ["#breakfast", "Breakfast"],
   ],
   "duty-free": [
     ["#taste", "Taste"],
