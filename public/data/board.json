@@ -1,5 +1,5 @@
 {
-  "checkinsUpdatedAt": "2026-12-15T08:27:07.114Z",
+  "checkinsUpdatedAt": "2026-12-16T08:34:01.699Z",
   "now": [
     {
       "name": "Henrique Cruz",
@@ -80,6 +80,16 @@
       "quote": "@SujithDifferent @oppo @OPPO__Support Sujith, this made my morning here in Porto, beta app and all. What should we do more of in 2027?",
       "url": "https://x.com/GamingTailor/status/2132421259380052210",
       "postedOn": "2026-12-14"
+    },
+    {
+      "name": "Tunahan Tolga Yıldız",
+      "handle": "@tunahantolga",
+      "role": "Founder",
+      "org": "TechSales",
+      "when": "15 Dec 2026",
+      "quote": "34, solo founder in Porto 🇵🇹\n\nBuilding TechSales: AI that finds your next customers and books the meetings.\n\nFounders, SaaS and AI builders, sales & GTM people, let's connect 👋",
+      "url": "https://x.com/tunahantolga/status/2132898210641510520",
+      "postedOn": "2026-12-15"
     }
   ],
   "past": [
@@ -609,6 +619,15 @@
       "price": "",
       "url": "https://kommunity.com/0xoposec/events/0x306830683068-cda1ed19",
       "note": "Porto security community's last meetup of 2026, 18:00–20:00: talks on TPM2-backed NAS encryption (Guilherme Cardoso) and turning file writes into RCE (Bruno Mendes, Rafael Castilho), plus a CTF. In person; registration on Kommunity."
+    },
+    {
+      "name": "The Test Tribe 32nd Porto Meetup – Accessibility Testing in QA",
+      "startsAt": "2026-12-16T18:30:00+00:00",
+      "place": "Aubay Portugal, Av. da Boavista 1180",
+      "city": "Porto",
+      "price": "",
+      "url": "https://luma.com/ttt-32nd-porto",
+      "note": "QA and engineering meetup, 18:30–21:30. Talk by Magda Rocha (QA Analyst, Broadvoice) on accessibility testing. Registration on Luma."
     }
   ]
 }
