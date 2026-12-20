@@ -1,5 +1,5 @@
 {
-  "checkinsUpdatedAt": "2026-12-19T08:29:18.678Z",
+  "checkinsUpdatedAt": "2026-12-20T08:35:28.764Z",
   "now": [
     {
       "name": "Henrique Cruz",
@@ -678,6 +678,15 @@
       "price": "",
       "url": "https://luma.com/ttt-32nd-porto",
       "note": "QA and engineering meetup, 18:30–21:30. Talk by Magda Rocha (QA Analyst, Broadvoice) on accessibility testing. Registration on Luma."
+    },
+    {
+      "name": "Business Talks & Brunch #63",
+      "startsAt": "2027-01-02T11:00:00+00:00",
+      "place": "NOLA 2.0, Rua do Bolhão 124",
+      "city": "Porto",
+      "price": "€10",
+      "url": "https://pbn.cobuntu.com/events/business-talks-brunch-63",
+      "note": "Casual founder and entrepreneur networking brunch by Porto Business Network (hosted by Art Linkov & Álvaro de Mello Almeida), 11:00–15:00."
     }
   ]
 }
