@@ -132,10 +132,10 @@ export function DutyFreePage() {
                 type="Supermarket"
                 where="Everywhere in Porto"
                 mapUrl="https://www.google.com/maps/search/?api=1&query=Pingo+Doce+Porto"
-                photo="/duty-free/pingo-doce-cones.jpg"
+                photo="/duty-free/pingo-doce-store.jpg"
                 lastVerified="2026-12"
                 curation="picked"
-                sticker="Their\ncones"
+                sticker="/duty-free/pingo-doce-cones.jpg"
               />
             </ul>
           </div>
@@ -279,9 +279,11 @@ function InsightCard({
       <div className="relative aspect-[16/9] bg-card">
         {photo ? <img src={asset(photo)} alt={`${name} in Porto`} className="h-full w-full object-cover" /> : null}
         {sticker ? (
-          <span className="absolute top-3 left-3 grid size-14 -rotate-8 place-items-center rounded-full border-2 border-tile bg-paper/95 text-center font-mono text-[8px] leading-tight tracking-wider text-tile uppercase whitespace-pre-line shadow-sm">
-            {sticker}
-          </span>
+          <img
+            src={asset(sticker)}
+            alt=""
+            className="absolute bottom-2 left-2 w-24 rounded-lg border-2 border-paper object-cover shadow-md -rotate-6 sm:w-28"
+          />
         ) : null}
       </div>
       {curation === "picked" ? (
