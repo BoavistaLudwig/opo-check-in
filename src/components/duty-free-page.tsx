@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import { TASTE, TAKE_HOME, type TasteItem, type TakeHomeItem } from "@/data/duty-free";
 import { CODE_UPDATED_AT } from "@/data/site";
 import { asset, sitePath } from "@/lib/base";
-import { checkedStamp } from "@/lib/format";
 import { SiteFooter, SiteHeader, Eyebrow } from "./layout";
 
 const btn =
