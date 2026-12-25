@@ -10,11 +10,11 @@ const btn =
   "inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 text-sm font-medium transition-colors";
 
 const WEEK = [
-  ["MON", "Arrive, settle into coworking", "Check in, walk Ribeira"],
-  ["TUE", "Focus day, escape room after work", "Beach day in Foz"],
-  ["WED", "Team breakfast at a hotel, then workshop at a venue", "Douro boat trip"],
-  ["THU", "Half day, Port cellar visit in Gaia together", "Joins the cellar visit"],
-  ["FRI", "Morning run, wrap-up, team dinner", "Shopping for Duty Free gifts"],
+  ["MON", "Arrive, short brief at a coworking", "Walk Ribeira, settle in"],
+  ["TUE", "Pitch practice at a venue", "Surf intro at Matosinhos"],
+  ["WED", "Morning Club breakfast, then the product session", "Douro sail"],
+  ["THU", "City walk that ends at a Gaia cellar", "Joins the cellar"],
+  ["FRI", "Wrap-up over lunch in Foz", "Duty Free, then the beach"],
 ] as const;
 
 const WHY = [
@@ -261,31 +261,31 @@ function WeekBoard() {
     <div className="mt-8 overflow-hidden rounded-2xl bg-[#161514] shadow-[0_12px_30px_rgba(0,0,0,.18)]">
       <div className="flex items-center justify-between border-b border-[#2a2826] px-4 py-3 font-mono text-xs tracking-widest text-[#E8A33D]">
         <span>SAMPLE WEEK · OPO</span>
-        <span>TEAM / FAMILY</span>
+        <span>WORK / VACATION</span>
       </div>
       <div className="hidden grid-cols-[4rem_1fr_1fr] gap-2 px-4 py-2 text-[10px] tracking-widest text-[#8A8478] sm:grid">
         <span>DAY</span>
-        <span>TEAM</span>
-        <span>FAMILY</span>
+        <span>WORK</span>
+        <span>VACATION</span>
       </div>
       <ul>
-        {WEEK.map(([day, team, family]) => (
+        {WEEK.map(([day, work, vacation]) => (
           <li key={day} className="border-t border-[#2a2826] px-4 py-3 font-mono text-sm tracking-wide text-[#EDE6D6]">
             <div className="grid gap-1 sm:grid-cols-[4rem_1fr_1fr] sm:items-center sm:gap-2">
               <span className="text-[#E8A33D]">{day}</span>
-              <span>{team.startsWith("Team breakfast") ? (
+              <span>{work.startsWith("Morning Club") ? (
                 <>
-                  <a href="#team-building" className="underline">Team breakfast</a>
-                  {team.slice("Team breakfast".length)}
+                  <a href="#team-building" className="underline">Morning Club</a>
+                  {work.slice("Morning Club".length)}
                 </>
-              ) : team}</span>
+              ) : work}</span>
               <span className="text-[#C9C2B4]">
-                {family.includes("Duty Free") ? (
+                {vacation.includes("Duty Free") ? (
                   <>
-                    Shopping for <a href={sitePath("/duty-free")} className="underline">Duty Free gifts</a>
+                    <a href={sitePath("/duty-free")} className="underline">Duty Free</a>, then the beach
                   </>
                 ) : (
-                  family
+                  vacation
                 )}
               </span>
             </div>
