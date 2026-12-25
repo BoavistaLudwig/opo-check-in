@@ -10,11 +10,11 @@ const btn =
   "inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 text-sm font-medium transition-colors";
 
 const WEEK = [
-  ["MON", "Arrive, short brief at a coworking", "Walk Ribeira, settle in"],
-  ["TUE", "Pitch practice at a venue", "Surf intro at Matosinhos"],
-  ["WED", "Morning Club breakfast, then the product session", "Douro sail"],
-  ["THU", "City walk that ends at a Gaia cellar", "Joins the cellar"],
-  ["FRI", "Wrap-up over lunch in Foz", "Duty Free, then the beach"],
+  ["MON", "Arrive, brief at Porto i/o Downtown", "Walk Ribeira, settle in"],
+  ["TUE", "Seminar in the Infante Hall at Alfândega", "Group surf with Onda Pura, Matosinhos"],
+  ["WED", "Morning Club breakfast, then Loios Room at Cardosas", "Private sail on the Douro"],
+  ["THU", "Session in the General Assembly Room, Palácio da Bolsa", "Cellar visit in Gaia"],
+  ["FRI", "Wrap-up in the Porto Room at The Yeatman", "Duty Free, then Foz"],
 ] as const;
 
 const WHY = [
