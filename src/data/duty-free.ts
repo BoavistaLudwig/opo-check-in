@@ -28,7 +28,7 @@ export const TASTE: TasteItem[] = [
     name: "daTerra",
     oneLiner: "An all-you-can-eat vegan buffet, affordable and throughout Porto.",
     type: "Food",
-    whereToTry: "Several locations; flagship on Rua Mouzinho da Silveira 249, Baixa",
+    whereToTry: "Throughout Porto",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=daTerra+Baixa+Mouzinho+da+Silveira+249+Porto",
     photo: "/duty-free/daterra.jpg",
     source: "https://www.daterra.pt/",
