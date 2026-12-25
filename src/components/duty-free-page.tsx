@@ -1,4 +1,4 @@
-import { Gift, MapPin, ShoppingBag, Sparkles, Utensils } from "lucide-react";
+import { Gift, MapPin, ShoppingBag, Utensils } from "lucide-react";
 import type { ReactNode } from "react";
 import { TASTE, TAKE_HOME, type TasteItem, type TakeHomeItem } from "@/data/duty-free";
 import { CODE_UPDATED_AT } from "@/data/site";
@@ -56,13 +56,6 @@ export function DutyFreePage() {
                 </p>
                 <p className="mt-1 text-glaze">Small, useful finds.</p>
               </li>
-              <li>
-                <p className="flex items-center gap-2 font-serif text-base text-paper">
-                  <Sparkles className="size-4 text-paper" aria-hidden="true" />
-                  Kept current
-                </p>
-                <p className="mt-1 text-glaze">Grok bot adds new entries over time.</p>
-              </li>
             </ul>
           </div>
         </section>
@@ -72,7 +65,7 @@ export function DutyFreePage() {
             <Eyebrow icon={<Utensils className="size-3.5" aria-hidden="true" />}>Taste</Eyebrow>
             <h2 className="mt-2 max-w-lg font-serif text-3xl text-ink sm:text-4xl">Eat and drink here.</h2>
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted">
-              The things Porto does best, and that never taste quite the same anywhere else. Most of them are easy on the budget, too.
+              The things Porto does best, and that never taste quite the same anywhere else.
             </p>
             <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {TASTE.map((item) => (
