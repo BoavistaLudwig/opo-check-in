@@ -109,8 +109,8 @@ export function DutyFreePage() {
               <InsightCard
                 name="Mr. Pizza"
                 oneLiner="The best, most yummy pizza in town."
-                type="Food"
-                where="Near the centre"
+                type="Fast food"
+                where="Gaia"
                 mapUrl="https://www.google.com/maps/place/Mr.+Pizza/@41.1492,-8.6105,17z"
                 photo="/mr-pizza.png"
                 lastVerified="2026-12"
@@ -120,7 +120,7 @@ export function DutyFreePage() {
                 name="Casa China"
                 oneLiner="A place where you find everything from Temu."
                 type="Store"
-                where="Near the centre"
+                where="Gaia"
                 mapUrl="https://www.google.com/maps/place/Casa+China/@41.1226133,-8.607558"
                 photo="/casa-china.png"
                 lastVerified="2026-12"
@@ -210,7 +210,6 @@ function TasteCard({ item }: { item: TasteItem }) {
           <Field label="Type" value={item.type} />
           <Field label="Where to try" value={item.whereToTry} />
         </dl>
-        <p className="mt-2 text-[10px] text-faint">{checkedStamp(item.lastVerified)}</p>
         <a href={item.mapUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-sm text-tile hover:underline">
           Map
         </a>
@@ -234,7 +233,6 @@ function TakeHomeCard({ item }: { item: TakeHomeItem }) {
           <Field label="Where to buy" value={item.whereToBuy} />
           <Field label="Packing" value={item.packing} />
         </dl>
-        <p className="mt-2 text-[10px] text-faint">{checkedStamp(item.lastVerified)}</p>
         <a href={item.mapUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-sm text-tile hover:underline">
           Map
         </a>
@@ -282,17 +280,10 @@ function InsightCard({
           <img
             src={asset(sticker)}
             alt=""
-            className="absolute bottom-2 left-2 w-24 rounded-lg border-2 border-paper object-cover shadow-md -rotate-6 sm:w-28"
+            className="absolute top-3 right-3 w-20 rounded-lg border-2 border-paper object-cover shadow-md -rotate-6 sm:w-24"
           />
         ) : null}
       </div>
-      {curation === "picked" ? (
-        <span className="absolute top-3 right-3 grid size-11 -rotate-8 place-items-center rounded-full border-2 border-tile bg-paper/90 text-center font-mono text-[8px] leading-tight tracking-wider text-tile uppercase">
-          PICKED<br />· OPO
-        </span>
-      ) : curation === "bot" ? (
-        <span className="absolute top-3 right-3 text-[10px] text-muted">Found by bot</span>
-      ) : null}
       <div className="p-5">
         <p className="font-serif text-xl text-ink">{name}</p>
         <p className="mt-1 text-sm text-muted">{oneLiner}</p>
@@ -300,7 +291,6 @@ function InsightCard({
           <Field label="Type" value={type} />
           <Field label="Where" value={where} />
         </dl>
-        <p className="mt-2 text-[10px] text-faint">{checkedStamp(lastVerified)}</p>
         <a href={mapUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-sm text-tile hover:underline">
           Map
         </a>
