@@ -132,7 +132,7 @@ export function DutyFreePage() {
                 type="Supermarket"
                 where="Everywhere in Porto"
                 mapUrl="https://www.google.com/maps/search/?api=1&query=Pingo+Doce+Porto"
-                photo="/duty-free/pingo-doce-store.jpg"
+                photo="/duty-free/pingo-doce-cones.jpg"
                 lastVerified="2026-12"
                 curation="picked"
                 sticker="Their\ncones"
