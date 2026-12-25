@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { Briefcase, Heart, Map as MapIcon, Sparkles, Sun, Users } from "lucide-react";
+import { Briefcase, Calendar, Footprints, Heart, Map as MapIcon, Plane, Plug, Shield, Sparkles, Sun, Users, Waves } from "lucide-react";
 import { CATEGORIES, PLACES, TEAM_BUILDING, ALIADOS, type WorkCategory } from "@/data/workcation";
 import { CODE_UPDATED_AT } from "@/data/site";
 import { asset, sitePath } from "@/lib/base";
@@ -18,12 +18,12 @@ const WEEK = [
 ] as const;
 
 const WHY = [
-  ["Walkable", "The centre, the river and most of what you need are a short walk apart."],
-  ["Safe", "Relaxed streets, day and night, with or without kids."],
-  ["Plug and play", "Rooms, cafés and activities you can book and use without a local fix."],
-  ["Ocean and river", "Surf at Matosinhos, sunsets at Foz, boat trips on the Douro."],
-  ["Easy to reach", "Direct flights from across Europe and beyond, with the airport a short metro ride from the centre."],
-  ["Always something on", "Festivals, markets, concerts and a startup scene that meets every week."],
+  { label: "Walkable", line: "The centre, the river and most of what you need are a short walk apart.", Icon: Footprints },
+  { label: "Safe", line: "Relaxed streets, day and night, with or without kids.", Icon: Shield },
+  { label: "Plug and play", line: "Rooms, cafés and activities you can book and use without a local fix.", Icon: Plug },
+  { label: "Ocean and river", line: "Surf at Matosinhos, sunsets at Foz, boat trips on the Douro.", Icon: Waves },
+  { label: "Easy to reach", line: "Direct flights from across Europe and beyond, with the airport a short metro ride from the centre.", Icon: Plane },
+  { label: "Always something on", line: "Festivals, markets, concerts and a startup scene that meets every week.", Icon: Calendar },
 ] as const;
 
 export function WorkcationPage() {
@@ -124,9 +124,10 @@ export function WorkcationPage() {
               A city small enough to walk and big enough never to run out of things to do. Teams get focus, families get a holiday, and nobody needs a car.
             </p>
             <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {WHY.map(([label, line]) => (
-                <li key={label} className="surface rounded-2xl p-5">
-                  <p className="font-serif text-xl text-ink">{label}</p>
+              {WHY.map(({ label, line, Icon }) => (
+                <li key={label} className="surface relative rounded-2xl p-5">
+                  <Icon className="absolute top-4 right-4 size-5 text-tile/40" aria-hidden="true" />
+                  <p className="pr-8 font-serif text-xl text-ink">{label}</p>
                   <p className="mt-2 text-sm text-muted">{line}</p>
                 </li>
               ))}
