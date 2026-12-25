@@ -9,7 +9,7 @@ const btn =
   "inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 text-sm font-medium transition-colors";
 
 const PHOTO_CREDITS =
-  "Tawny Port bottle by Timeless Wines. Claus Porto soaps by Amazon. Arcádia chocolates by Salt of Portugal. Gaia cellars riverside by Dale Cruse, Wikimedia Commons. Other product photos from public sources.";
+  "Gazela bottle from Wine.com. Portuguese tiles from public sources. Gaia cellars riverside by Dale Cruse, Wikimedia Commons. Other product photos from public sources.";
 
 export function DutyFreePage() {
   return (
