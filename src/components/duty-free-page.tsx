@@ -127,14 +127,15 @@ export function DutyFreePage() {
                 curation="picked"
               />
               <InsightCard
-                name="Mercado Porto Belo"
-                oneLiner="A spot where you can support local artists and buy gifts."
-                type="Market"
-                where="Praça de Carlos Alberto, by the monument"
-                mapUrl="https://www.google.com/maps/search/?api=1&query=Mercado+Porto+Belo+Praça+de+Carlos+Alberto"
-                photo="/duty-free/porto-belo.jpg"
+                name="Pingo Doce"
+                oneLiner="The highest quality yum for little bucks, throughout the city."
+                type="Supermarket"
+                where="Everywhere in Porto"
+                mapUrl="https://www.google.com/maps/search/?api=1&query=Pingo+Doce+Porto"
+                photo="/duty-free/pingo-doce-store.jpg"
                 lastVerified="2026-12"
-                curation="bot"
+                curation="picked"
+                sticker="Their\ncones"
               />
             </ul>
           </div>
@@ -261,6 +262,7 @@ function InsightCard({
   photo,
   lastVerified,
   curation,
+  sticker,
 }: {
   name: string;
   oneLiner: string;
@@ -270,11 +272,17 @@ function InsightCard({
   photo: string;
   lastVerified: string;
   curation?: "picked" | "bot";
+  sticker?: string;
 }) {
   return (
     <li className="surface relative overflow-hidden rounded-2xl">
-      <div className="aspect-[16/9] bg-card">
+      <div className="relative aspect-[16/9] bg-card">
         {photo ? <img src={asset(photo)} alt={`${name} in Porto`} className="h-full w-full object-cover" /> : null}
+        {sticker ? (
+          <span className="absolute top-3 left-3 grid size-14 -rotate-8 place-items-center rounded-full border-2 border-tile bg-paper/95 text-center font-mono text-[8px] leading-tight tracking-wider text-tile uppercase whitespace-pre-line shadow-sm">
+            {sticker}
+          </span>
+        ) : null}
       </div>
       {curation === "picked" ? (
         <span className="absolute top-3 right-3 grid size-11 -rotate-8 place-items-center rounded-full border-2 border-tile bg-paper/90 text-center font-mono text-[8px] leading-tight tracking-wider text-tile uppercase">
