@@ -1,5 +1,5 @@
 {
-  "checkinsUpdatedAt": "2026-12-25T08:29:11.316Z",
+  "checkinsUpdatedAt": "2026-12-26T08:36:35.267Z",
   "now": [
     {
       "name": "Henrique Cruz",
@@ -260,6 +260,16 @@
       "quote": "@Danny_H_W @e2e @thiagobrez I'm in Porto. Will there be e2e meetups here?",
       "url": "https://x.com/f_cascalheira/status/2136148043573641589",
       "postedOn": "2026-12-24"
+    },
+    {
+      "name": "Seun Badejo",
+      "handle": "@Xeunbadejo",
+      "role": "Founder",
+      "org": "RepliKit.ai",
+      "when": "25 Dec 2026",
+      "quote": "@emanuelsa @rob_louw @gwevans6 @elyxdesign Hey man, sent you a dm. \n\nI’m in Porto for the next month and would like to grab a coffee after the holidays.\n\nThere’s not a lot of people that understand building design tools the way you do and I’m building one to solve brand systems for teams using continuous evals.",
+      "url": "https://x.com/Xeunbadejo/status/2136470787011821782",
+      "postedOn": "2026-12-25"
     }
   ],
   "past": [
@@ -807,6 +817,15 @@
       "price": "€10",
       "url": "https://pbn.cobuntu.com/events/business-talks-brunch-63",
       "note": "Casual founder and entrepreneur networking brunch by Porto Business Network (hosted by Art Linkov & Álvaro de Mello Almeida), 11:00–15:00."
+    },
+    {
+      "name": "The Build Room",
+      "startsAt": "2027-01-09T12:30:00+00:00",
+      "place": "NOLA 2.0, R. do Bolhão 124",
+      "city": "Porto",
+      "price": "€5.00",
+      "url": "https://www.meetup.com/the-build-room/events/317896414/",
+      "note": "Three-hour Saturday session in Porto for people already building with AI (Claude Code, agents, MCPs, automations)."
     }
   ]
 }
