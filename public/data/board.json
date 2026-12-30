@@ -1,5 +1,5 @@
 {
-  "checkinsUpdatedAt": "2026-12-28T08:32:20.736Z",
+  "checkinsUpdatedAt": "2026-12-30T08:28:39.963Z",
   "now": [
     {
       "name": "Henrique Cruz",
@@ -836,6 +836,15 @@
       "price": "€5.00",
       "url": "https://www.meetup.com/the-build-room/events/317896414/",
       "note": "Three-hour Saturday session in Porto for people already building with AI (Claude Code, agents, MCPs, automations)."
+    },
+    {
+      "name": "OWASP Porto Chapter Meetup #14 – Osiris",
+      "startsAt": "2027-01-13T18:00:00+00:00",
+      "place": "Auditorium B, INESC TEC, Campus da FEUP, Rua Dr. Roberto Frias",
+      "city": "Porto",
+      "price": "",
+      "url": "https://luma.com/uua0lbiw",
+      "note": "Application security meetup, 18:00–21:00. Talks by Diogo Gouveia (BLE device hacking) and Pedro Fortuna (Jscrambler co-founder & CTO) on the limits of CSP; dinner and drinks by INESC TEC. Registration on Luma."
     }
   ]
 }
